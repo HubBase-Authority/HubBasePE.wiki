@@ -4,3 +4,4 @@
 ## 0.0.1b2 - Main.py to support HubBase a9.1
 # 0.0.1rc1 - Supports HubBase a10PR
 ## 0.0.1rc2 - Supports HubBase a10
+# 0.0.1 - Supports HubBase 0.0.1
