@@ -5,3 +5,4 @@
 # 0.0.1rc1 - Supports HubBase a10PR
 ## 0.0.1rc2 - Supports HubBase a10
 # 0.0.1 - Supports HubBase 0.0.1
+# From there all releases sync with HB so look at its wiki
